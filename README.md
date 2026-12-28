@@ -128,15 +128,6 @@
 
 ---
 
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/uddhavwarule2448-glitch/uddhavwarule2448-glitch/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
-
-</div>
-
----
 
 ## 🌐 Connect With Me
 
