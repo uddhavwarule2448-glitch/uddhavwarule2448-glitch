@@ -1,28 +1,29 @@
 
-<h1 align="center">Hi 👋, I'm YOUR NAME</h1>
-<h3 align="center">🚀 Passionate Developer | Tech Enthusiast | Lifelong Learner</h3>
+<h1 align="center">👋 Hey, I'm Uddhav Warule</h1>
+<h3 align="center">🚀 Developer | Tech Enthusiast | Future Innovator</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;I+Love+Building+Cool+Projects;Always+Learning+New+Things!" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Passionate+About+Coding+%F0%9F%92%BB;Building+Ideas+Into+Reality+%E2%9C%A8;Always+Learning+%F0%9F%9A%80" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=uddhavwarule2448-glitch&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
 </p>
 
 ---
 
-## 🌟 About Me
+## 🧑‍💻 ABOUT ME
 
-- 🔭 Currently working on **Awesome Projects**
-- 🌱 Currently learning **Web Development**
-- 💡 Interested in **Technology & Programming**
-- 🎯 Goal: Become a great developer
-- ⚡ Fun fact: I turn ☕ into code!
+- 👨‍💻 Hi, I'm **Uddhav Warule**
+- 🌱 Exploring new technologies and programming
+- 💡 Passionate about coding and innovation
+- 🎯 Working towards becoming a skilled developer
+- 🚀 Turning creative ideas into real projects
+- ⚡ Fun fact: Great things start with a single line of code!
 
 ---
 
-## 🛠️ Tech Stack
+## 💻 TECH STACK
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,python,java,cpp,react,nodejs,git,github,vscode" />
@@ -30,50 +31,58 @@
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GITHUB STATISTICS
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=uddhavwarule2448-glitch&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uddhavwarule2448-glitch&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-## 🔥 Contribution Streak
+## 🔥 CONTRIBUTION STREAK
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=uddhavwarule2448-glitch&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-## 🏆 GitHub Trophies
+## 🏆 GITHUB TROPHIES
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&row=1&column=6" />
+  <img src="https://github-profile-trophy.vercel.app/?username=uddhavwarule2448-glitch&theme=tokyonight&no-frame=true&row=1&column=6" />
 </p>
 
 ---
 
-## 🌐 Connect With Me
+## 🌐 CONNECT WITH ME
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://github.com/uddhavwarule2448-glitch">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/in/uddhavwarule">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="mailto:uddhavwaurle2448@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-<h3 align="center">💖 Thanks for visiting my profile!</h3>
-<h4 align="center">⭐ Don't forget to star my repositories!</h4>
+## 💭 DEVELOPER QUOTE
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+  <i>"Code is like humor. When you have to explain it, it's bad."</i>
+</p>
+
+---
+
+<h3 align="center">💜 THANKS FOR VISITING MY PROFILE!</h3>
+<h4 align="center">⭐ Keep Coding | Keep Creating | Keep Growing 🚀</h4>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
 </p>
